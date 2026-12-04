@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBook | Movie Tickets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">Cine<span>Book</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#booking">Book Tickets</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tagline">YOUR MOVIE NIGHT STARTS HERE</p>
+        <h1>Big stories.<br><span>Big screen.</span></h1>
+        <p>Find your favourite movie and book your seats in just a few clicks.</p>
+        <a class="primary-btn" href="#movies">Explore Movies</a>
+      </div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-heading">
+        <div>
+          <p class="tagline">NOW SHOWING</p>
+          <h2>Choose your movie</h2>
+        </div>
+        <span class="muted">Pick a movie to get started</span>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer movie poster">
+          <div class="movie-info">
+            <h3>Oppenheimer</h3><p>Drama · 3h 00m</p>
+            <button class="book-btn" data-movie="Oppenheimer">Book Now</button>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nulo.jpg" alt="The Batman movie poster">
+          <div class="movie-info">
+            <h3>The Batman</h3><p>Action · 2h 56m</p>
+            <button class="book-btn" data-movie="The Batman">Book Now</button>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune movie poster">
+          <div class="movie-info">
+            <h3>Dune</h3><p>Sci-Fi · 2h 35m</p>
+            <button class="book-btn" data-movie="Dune">Book Now</button>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Inception movie poster">
+          <div class="movie-info">
+            <h3>Inception</h3><p>Sci-Fi · 2h 28m</p>
+            <button class="book-btn" data-movie="Inception">Book Now</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-box">
+        <p class="tagline">RESERVE YOUR SEATS</p>
+        <h2>Book your tickets</h2>
+        <form id="bookingForm">
+          <label for="movie">Select movie</label>
+          <select id="movie" required>
+            <option value="">Choose a movie</option>
+            <option>Oppenheimer</option>
+            <option>The Batman</option>
+            <option>Dune</option>
+            <option>Inception</option>
+          </select>
+
+          <div class="form-row">
+            <div>
+              <label for="date">Select date</label>
+              <input type="date" id="date" required>
+            </div>
+            <div>
+              <label for="time">Show time</label>
+              <select id="time" required>
+                <option value="">Choose time</option>
+                <option>10:00 AM</option>
+                <option>1:30 PM</option>
+                <option>5:00 PM</option>
+                <option>8:30 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="tickets">Number of tickets</label>
+          <input type="number" id="tickets" min="1" max="10" value="1" required>
+          <p class="price-note">Ticket price: ₹180 per person</p>
+          <button class="primary-btn submit-btn" type="submit">Confirm Booking</button>
+        </form>
+        <div id="confirmation" class="confirmation" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#">Cine<span>Book</span></a>
+    <p>© 2026 CineBook. Demo movie booking website.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
